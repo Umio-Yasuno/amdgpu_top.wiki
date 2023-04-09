@@ -1,0 +1,19 @@
+# Frequently Asked Questions
+## What is the difference between `AMDGPU_TOP` and [RadeonTop](https://github.com/clbr/radeontop) ?
+
+|    | `AMDGPU_TOP` | `RadeonTop` |
+| :- | :----------: | :---------: |
+| radeon (R600) support | N | Y |
+| amdgpu support | Y | Y |
+| GRBM performance counter support | Y | Y |
+| GFX10 GRBM performance counter support [^1] [^2] | Y | N |
+| GRBM2 performance counter support | Y | N |
+| CP_STAT | Y | N |
+| `fdinfo` (VRAM and GPU engines usage per process ) | Y | N |
+| Sensors | Y | N |
+| GPU Metrics | Y | N |
+
+`AMDGPU_TOP` also displays information such as the number of CUs, VRAM type, and VRAM bus width available from `libdrm_amdgpu`.
+
+[^1]: In GFX10, GRBM indexes are different from previous versions.
+[^2]: <https://github.com/clbr/radeontop/pull/93>
