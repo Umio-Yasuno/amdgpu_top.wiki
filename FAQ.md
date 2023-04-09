@@ -3,7 +3,7 @@
 
 |    | `AMDGPU_TOP` | `RadeonTop` |
 | :- | :----------: | :---------: |
-| Languages | Rust | C |
+| Language | Rust | C |
 | translation | N | Y |
 | radeon (R600) support | N | Y |
 | amdgpu support | Y | Y |
