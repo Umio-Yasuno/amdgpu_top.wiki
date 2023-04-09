@@ -10,7 +10,7 @@
 | GRBM performance counter support | Y | Y |
 | GFX10 GRBM performance counter support [^1] [^2] | Y | N |
 | GRBM2 performance counter support | Y | N |
-| CP_STAT | Y | N |
+| CP_STAT performance counter support | Y | N |
 | `fdinfo` (VRAM and GPU engines usage per process ) | Y | N |
 | Sensors | Y | N |
 | [GPU Metrics](https://github.com/Umio-Yasuno/amdgpu_top/wiki/Information#gpu-metrics) | Y | N |
