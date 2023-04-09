@@ -3,9 +3,10 @@
 
 |    | `AMDGPU_TOP` | `RadeonTop` |
 | :- | :----------: | :---------: |
+| Languages | Rust | C |
+| translation | N | Y |
 | radeon (R600) support | N | Y |
 | amdgpu support | Y | Y |
-| translation | N | Y |
 | GRBM performance counter support | Y | Y |
 | GFX10 GRBM performance counter support [^1] [^2] | Y | N |
 | GRBM2 performance counter support | Y | N |
