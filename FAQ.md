@@ -17,5 +17,5 @@
 
 `AMDGPU_TOP` also displays information such as the number of CUs, VRAM type, and VRAM bus width available from `libdrm_amdgpu`.
 
-[^1]: In GFX10, GRBM indexes are different from previous versions.  
+[^1]: In GFX10, GRBM indexes are different from previous generations.  
 [^2]: <https://github.com/clbr/radeontop/pull/93>  
