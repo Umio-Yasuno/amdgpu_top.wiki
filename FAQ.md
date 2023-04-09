@@ -13,7 +13,7 @@
 | CP_STAT | Y | N |
 | `fdinfo` (VRAM and GPU engines usage per process ) | Y | N |
 | Sensors | Y | N |
-| GPU Metrics | Y | N |
+| [GPU Metrics](https://github.com/Umio-Yasuno/amdgpu_top/wiki/Information#gpu-metrics) | Y | N |
 
 `AMDGPU_TOP` also displays information such as the number of CUs, VRAM type, and VRAM bus width available from `libdrm_amdgpu`.
 
